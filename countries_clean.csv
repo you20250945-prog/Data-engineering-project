@@ -1,0 +1,255 @@
+country,code,region,subregion,population,area_km2,capitals,languages,currencies,borders,code_missing,population_zero
+Abkhazia,,Asia,Western Asia,244236,8665.0,Sukhumi,Abkhaz; Russian,RUB: Russian ruble (₽),GEO; RUS,True,False
+Afghanistan,AFG,Asia,Southern Asia,43844000,652230.0,Kabul,Dari; Pashto; Turkmen,AFN: Afghan afghani (؋),IRN; PAK; TKM; UZB; TJK; CHN,False,False
+Albania,ALB,Europe,Southeast Europe,2335930,28748.0,Tirana,Albanian,ALL: Albanian lek (L),MNE; GRC; MKD; UNK,False,False
+Algeria,DZA,Africa,Northern Africa,47400000,2381741.0,Algiers,Arabic,DZD: Algerian dinar (د.ج),TUN; LBY; NER; ESH; MRT; MLI; MAR,False,False
+American Samoa,ASM,Oceania,Polynesia,43268,199.0,Pago Pago,English; Samoan,USD: United States dollar ($),,False,False
+Andorra,AND,Europe,Southern Europe,90271,468.0,Andorra la Vella,Catalan,EUR: Euro (€),FRA; ESP,False,False
+Angola,AGO,Africa,Middle Africa,38778554,1246700.0,Luanda,Portuguese,AOA: Angolan kwanza (Kz),COG; COD; ZMB; NAM,False,False
+Anguilla,AIA,Americas,Caribbean,16010,91.0,The Valley,English,XCD: Eastern Caribbean dollar ($),,False,False
+Antarctica,ATA,Antarctic,,1300,14000000.0,,,,,False,False
+Antigua and Barbuda,ATG,Americas,Caribbean,106365,442.0,Saint John's,English,XCD: Eastern Caribbean dollar ($),,False,False
+Argentina,ARG,Americas,South America,46466688,2780400.0,Buenos Aires,Guarani; Spanish,ARS: Argentine peso ($),BOL; BRA; CHL; PRY; URY,False,False
+Armenia,ARM,Asia,Western Asia,3103900,29743.0,Yerevan,Armenian,AMD: Armenian dram (֏),AZE; GEO; IRN; TUR,False,False
+Aruba,ABW,Americas,Caribbean,110625,180.0,Oranjestad,Dutch; Papiamento,AWG: Aruban florin (ƒ),,False,False
+Australia,AUS,Oceania,Australia and New Zealand,27921150,7692024.0,Canberra,English,AUD: Australian dollar ($),,False,False
+Austria,AUT,Europe,Central Europe,9228795,83871.0,Vienna,German,EUR: Euro (€),CZE; DEU; HUN; ITA; LIE; SVK; SVN; CHE,False,False
+Azerbaijan,AZE,Asia,Western Asia,10273450,86600.0,Baku,Azerbaijani,AZN: Azerbaijani manat (₼),ARM; GEO; IRN; RUS; TUR,False,False
+Bahamas,BHS,Americas,Caribbean,398165,13943.0,Nassau,English,BSD: Bahamian dollar ($); USD: United States dollar ($),,False,False
+Bahrain,BHR,Asia,Western Asia,1603260,765.0,Manama,Arabic,BHD: Bahraini dinar (.د.ب),,False,False
+Bangladesh,BGD,Asia,Southern Asia,169828911,147570.0,Dhaka,Bengali,BDT: Bangladeshi taka (৳),MMR; IND,False,False
+Barbados,BRB,Americas,Caribbean,261692,430.0,Bridgetown,English,BBD: Barbadian dollar ($),,False,False
+Belarus,BLR,Europe,Eastern Europe,9056080,207600.0,Minsk,Belarusian; Russian,BYN: Belarusian ruble (Br),LVA; LTU; POL; RUS; UKR,False,False
+Belgium,BEL,Europe,Western Europe,11947050,30528.0,Brussels,German; French; Dutch,EUR: Euro (€),FRA; DEU; LUX; NLD,False,False
+Belize,BLZ,Americas,Central America,418982,22966.0,Belmopan,Belize Kriol; English; Spanish,BZD: Belize dollar ($),GTM; MEX,False,False
+Benin,BEN,Africa,Western Africa,13551992,112622.0,Porto-Novo,French,XOF: West African CFA franc (Fr),BFA; NER; NGA; TGO,False,False
+Bermuda,BMU,Americas,North America,64055,54.0,Hamilton,English,BMD: Bermudian dollar ($),,False,False
+Bhutan,BTN,Asia,Southern Asia,790718,38394.0,Thimphu,Dzongkha,BTN: Bhutanese ngultrum (Nu.); INR: Indian rupee (₹),CHN; IND,False,False
+Bolivia,BOL,Americas,South America,11365333,1098581.0,Sucre; La Paz,Aymara; Guarani; Quechua; Spanish,BOB: Bolivian boliviano (Bs.),ARG; BRA; CHL; PRY; PER,False,False
+Bosnia and Herzegovina,BIH,Europe,Southeast Europe,3402000,51209.0,Sarajevo,Bosnian; Croatian; Serbian,BAM: Bosnia and Herzegovina convertible mark (KM),HRV; MNE; SRB,False,False
+Botswana,BWA,Africa,Southern Africa,2515633,582000.0,Gaborone,English; Tswana,BWP: Botswana pula (P),NAM; ZAF; ZMB; ZWE,False,False
+Bouvet Island,BVT,Antarctic,,0,49.0,,Norwegian,,,False,True
+Brazil,BRA,Americas,South America,214211951,8515767.0,Brasília,Portuguese,BRL: Brazilian real (R$),ARG; BOL; COL; GUF; GUY; PRY; PER; SUR; URY; VEN,False,False
+British Indian Ocean Territory,IOT,Africa,Eastern Africa,2000,60.0,Diego Garcia,English,USD: United States dollar ($),,False,False
+British Virgin Islands,VGB,Americas,Caribbean,38984,151.0,Road Town,English,USD: United States dollar ($),,False,False
+Brunei,BRN,Asia,South-Eastern Asia,458600,5765.0,Bandar Seri Begawan,Malay,BND: Brunei dollar ($); SGD: Singapore dollar ($),MYS,False,False
+Bulgaria,BGR,Europe,Southeast Europe,6423207,110879.0,Sofia,Bulgarian,EUR: Euro (€),GRC; MKD; ROU; SRB; TUR,False,False
+Burkina Faso,BFA,Africa,Western Africa,22489126,272967.0,Ouagadougou,French,XOF: West African CFA franc (Fr),BEN; CIV; GHA; MLI; NER; TGO,False,False
+Burundi,BDI,Africa,Eastern Africa,12332788,27834.0,Gitega,French; Rundi,BIF: Burundian franc (Fr),COD; RWA; TZA,False,False
+Cabo Verde,CPV,Africa,Western Africa,491233,4033.0,Praia,Portuguese,CVE: Cape Verdean escudo (Esc),,False,False
+Cambodia,KHM,Asia,South-Eastern Asia,17816143,181035.0,Phnom Penh,Khmer,KHR: Cambodian riel (៛); USD: United States dollar ($),LAO; THA; VNM,False,False
+Cameroon,CMR,Africa,Middle Africa,29442327,475442.0,Yaoundé,English; French,XAF: Central African CFA franc (Fr),CAF; TCD; COG; GNQ; GAB; NGA,False,False
+Canada,CAN,Americas,North America,41798407,9984670.0,Ottawa,English; French,CAD: Canadian dollar ($),USA,False,False
+Caribbean Netherlands,BES,Americas,Caribbean,31980,328.0,Kralendijk,English; Dutch; Papiamento,USD: United States dollar ($),,False,False
+Cayman Islands,CYM,Americas,Caribbean,90577,264.0,George Town,English,KYD: Cayman Islands dollar ($),,False,False
+Central African Republic,CAF,Africa,Middle Africa,5513282,622984.0,Bangui,French; Sango,XAF: Central African CFA franc (Fr),CMR; TCD; COD; COG; SSD; SDN,False,False
+Chad,TCD,Africa,Middle Africa,20031602,1284000.0,N'Djamena,Arabic; French,XAF: Central African CFA franc (Fr),CMR; CAF; LBY; NER; NGA; SDN,False,False
+Chile,CHL,Americas,South America,20150948,756102.0,Santiago,Spanish,CLP: Chilean peso ($),ARG; BOL; PER,False,False
+China,CHN,Asia,Eastern Asia,1404890000,9706961.0,Beijing,Chinese,CNY: Chinese yuan (¥),AFG; BTN; MMR; HKG; IND; KAZ; NPL; PRK; KGZ; LAO; MAC; MNG; PAK; RUS; TJK; VNM,False,False
+Christmas Island,CXR,Oceania,Australia and New Zealand,1692,135.0,Flying Fish Cove,English,AUD: Australian dollar ($),,False,False
+Cocos (Keeling) Islands,CCK,Oceania,Australia and New Zealand,593,14.0,West Island,English,AUD: Australian dollar ($),,False,False
+Colombia,COL,Americas,South America,53399171,1141748.0,Bogotá,Spanish,COP: Colombian peso ($),BRA; ECU; PAN; PER; VEN,False,False
+Comoros,COM,Africa,Eastern Africa,944388,1862.0,Moroni,Arabic; French; Ngazidja Comorian,KMF: Comorian franc (Fr),,False,False
+Congo,COG,Africa,Middle Africa,6332961,342000.0,Brazzaville,French; Kongo; Lingala,XAF: Central African CFA franc (Fr),AGO; CMR; CAF; COD; GAB,False,False
+Cook Islands,COK,Oceania,Polynesia,15040,236.0,Avarua,English; Cook Islands Maori,CKD: Cook Islands dollar ($); NZD: New Zealand dollar ($),,False,False
+Costa Rica,CRI,Americas,Central America,5160700,51100.0,San José,Spanish,CRC: Costa Rican colón (₡),NIC; PAN,False,False
+Croatia,HRV,Europe,Southeast Europe,3874993,56594.0,Zagreb,Croatian,EUR: Euro (€),BIH; HUN; MNE; SRB; SVN,False,False
+Cuba,CUB,Americas,Caribbean,9434593,109884.0,Havana,Spanish,CUP: Cuban peso ($),,False,False
+Curaçao,CUW,Americas,Caribbean,155826,444.0,Willemstad,English; Dutch; Papiamento,XCG: Caribbean guilder (Cg),,False,False
+Cyprus,CYP,Europe,Southern Europe,996600,9251.0,Nicosia,Greek; Turkish,EUR: Euro (€),,False,False
+Czechia,CZE,Europe,Central Europe,10903655,78865.0,Prague,Czech; Slovak,CZK: Czech koruna (Kč),AUT; DEU; POL; SVK,False,False
+DRC,COD,Africa,Middle Africa,116452000,2344858.0,Kinshasa,French; Kongo; Lingala; Luba-Lulua; Swahili,CDF: Congolese franc (FC),AGO; BDI; CAF; COG; RWA; SSD; TZA; UGA; ZMB,False,False
+Denmark,DNK,Europe,Northern Europe,6044001,43094.0,Copenhagen,Danish,DKK: Danish krone (kr),DEU,False,False
+Djibouti,DJI,Africa,Eastern Africa,1066809,23200.0,Djibouti,Arabic; French,DJF: Djiboutian franc (Fr),ERI; ETH; SOM,False,False
+Dominica,DMA,Americas,Caribbean,65395,751.0,Roseau,English,XCD: Eastern Caribbean dollar ($),,False,False
+Dominican Republic,DOM,Americas,Caribbean,11532151,48671.0,Santo Domingo,Spanish,DOP: Dominican peso ($),HTI,False,False
+Ecuador,ECU,Americas,South America,18135478,276841.0,Quito,Spanish,USD: United States dollar ($),COL; PER,False,False
+Egypt,EGY,Africa,Northern Africa,108613296,1002450.0,Cairo,Arabic,EGP: Egyptian pound (ج.م),ISR; LBY; PSE; SDN,False,False
+El Salvador,SLV,Americas,Central America,6029976,21041.0,San Salvador,Spanish,USD: United States dollar ($),GTM; HND,False,False
+Equatorial Guinea,GNQ,Africa,Middle Africa,1795834,28051.0,Malabo,French; Portuguese; Spanish,XAF: Central African CFA franc (Fr),CMR; GAB,False,False
+Eritrea,ERI,Africa,Eastern Africa,3682669,117600.0,Asmara,Arabic; English; Tigrinya,ERN: Eritrean nakfa (Nfk),DJI; ETH; SDN,False,False
+Estonia,EST,Europe,Northern Europe,1360745,45227.0,Tallinn,Estonian,EUR: Euro (€),LVA; RUS,False,False
+Eswatini,SWZ,Africa,Southern Africa,1235549,17364.0,Mbabane; Lobamba,English; Swazi,SZL: Swazi lilangeni (L); ZAR: South African rand (R),MOZ; ZAF,False,False
+Ethiopia,ETH,Africa,Eastern Africa,111652998,1104300.0,Addis Ababa,Amharic,ETB: Ethiopian birr (Br),DJI; ERI; KEN; SOM; SSD; SDN,False,False
+Falkland Islands,FLK,Americas,South America,3662,12173.0,Stanley,English,FKP: Falkland Islands pound (£),,False,False
+Faroe Islands,FRO,Europe,Northern Europe,55466,1393.0,Tórshavn,Danish; Faroese,DKK: Danish krone (kr); FOK: Faroese króna (kr),,False,False
+Fiji,FJI,Oceania,Melanesia,902623,18272.0,Suva,English; Fijian; Fiji Hindi,FJD: Fijian dollar ($),,False,False
+Finland,FIN,Europe,Northern Europe,5664010,338424.0,Helsinki,Finnish; Swedish,EUR: Euro (€),NOR; SWE; RUS,False,False
+France,FRA,Europe,Western Europe,69081996,551695.0,Paris,French,EUR: Euro (€),AND; BEL; DEU; ITA; LUX; MCO; ESP; CHE,False,False
+French Guiana,GUF,Americas,South America,254541,83534.0,Cayenne,French,EUR: Euro (€),BRA; SUR,False,False
+French Polynesia,PYF,Oceania,Polynesia,278786,4167.0,Papeetē,French,XPF: CFP franc (₣),,False,False
+French Southern and Antarctic Lands,ATF,Antarctic,,400,7747.0,Port-aux-Français,French,EUR: Euro (€),,False,False
+Gabon,GAB,Africa,Middle Africa,2469296,267668.0,Libreville,French,XAF: Central African CFA franc (Fr),CMR; COG; GNQ,False,False
+Gambia,GMB,Africa,Western Africa,2422712,10689.0,Banjul,English,GMD: Gambian dalasi (D),SEN,False,False
+Georgia,GEO,Asia,Western Asia,3657000,69700.0,Tbilisi,Georgian,GEL: Georgian lari (₾),ARM; AZE; RUS; TUR,False,False
+Germany,DEU,Europe,Western Europe,83298787,357114.0,Berlin,German,EUR: Euro (€),AUT; BEL; CZE; DNK; FRA; LUX; NLD; POL; CHE,False,False
+Ghana,GHA,Africa,Western Africa,34378768,238533.0,Accra,English,GHS: Ghanaian cedi (₵),BFA; CIV; TGO,False,False
+Gibraltar,GIB,Europe,Southern Europe,38196,6.0,Gibraltar,English,GIP: Gibraltar pound (£),ESP,False,False
+Greece,GRC,Europe,Southern Europe,10372335,131990.0,Athens,Greek,EUR: Euro (€),ALB; BGR; TUR; MKD,False,False
+Greenland,GRL,Americas,North America,56945,2166086.0,Nuuk,Greenlandic,DKK: Danish krone (kr),,False,False
+Grenada,GRD,Americas,Caribbean,109021,344.0,St. George's,English,XCD: Eastern Caribbean dollar ($),,False,False
+Guadeloupe,GLP,Americas,Caribbean,400132,1628.0,Basse-Terre,French,EUR: Euro (€),,False,False
+Guam,GUM,Oceania,Micronesia,153836,549.0,Hagåtña,Chamorro; English; Spanish,USD: United States dollar ($),,False,False
+Guatemala,GTM,Americas,Central America,18406359,108889.0,Guatemala City,Spanish,GTQ: Guatemalan quetzal (Q),BLZ; SLV; HND; MEX,False,False
+Guernsey,GGY,Europe,Northern Europe,64781,78.0,St. Peter Port,English; French; Norman,GBP: British pound (£); GGP: Guernsey pound (£),,False,False
+Guinea,GIN,Africa,Western Africa,17521167,245857.0,Conakry,French,GNF: Guinean franc (Fr),CIV; GNB; LBR; MLI; SEN; SLE,False,False
+Guinea-Bissau,GNB,Africa,Western Africa,1890252,36125.0,Bissau,Portuguese; Upper Guinea Crioulo,XOF: West African CFA franc (Fr),GIN; SEN,False,False
+Guyana,GUY,Americas,South America,956044,214969.0,Georgetown,English,GYD: Guyanese dollar ($),BRA; SUR; VEN,False,False
+Haiti,HTI,Americas,Caribbean,11867032,27750.0,Port-au-Prince,French; Haitian Creole,HTG: Haitian gourde (G),DOM,False,False
+Heard Island and McDonald Islands,HMD,Antarctic,,0,412.0,,English,,,False,True
+Honduras,HND,Americas,Central America,10186738,112492.0,Tegucigalpa,Spanish,HNL: Honduran lempira (L),GTM; SLV; NIC,False,False
+Hong Kong,HKG,Asia,Eastern Asia,7498100,1104.0,City of Victoria,English; Chinese,HKD: Hong Kong dollar ($),CHN,False,False
+Hungary,HUN,Europe,Central Europe,9488428,93028.0,Budapest,Hungarian,HUF: Hungarian forint (Ft),AUT; HRV; ROU; SRB; SVK; SVN; UKR,False,False
+Iceland,ISL,Europe,Northern Europe,397710,103000.0,Reykjavik,Icelandic,ISK: Icelandic króna (kr),,False,False
+India,IND,Asia,Southern Asia,1429404000,3287590.0,New Delhi,English; Hindi; Tamil,INR: Indian rupee (₹),BGD; BTN; MMR; CHN; NPL; PAK,False,False
+Indonesia,IDN,Asia,South-Eastern Asia,290125073,1904569.0,Jakarta,Indonesian,IDR: Indonesian rupiah (Rp),TLS; MYS; PNG,False,False
+Iran,IRN,Asia,Southern Asia,87134000,1648195.0,Tehran,Persian,IRR: Iranian rial (﷼),AFG; ARM; AZE; IRQ; PAK; TUR; TKM,False,False
+Iraq,IRQ,Asia,Western Asia,46118793,438317.0,Baghdad,Arabic; Aramaic; Central Kurdish,IQD: Iraqi dinar (ع.د),IRN; JOR; KWT; SAU; SYR; TUR,False,False
+Ireland,IRL,Europe,Northern Europe,5525600,70273.0,Dublin,English; Irish,EUR: Euro (€),GBR,False,False
+Isle of Man,IMN,Europe,Northern Europe,84975,572.0,Douglas,English; Manx,GBP: British pound (£); IMP: Manx pound (£),,False,False
+Israel,ISR,Asia,Western Asia,10310300,20770.0,Jerusalem,Arabic; Hebrew,ILS: Israeli new shekel (₪),EGY; JOR; LBN; PSE; SYR,False,False
+Italy,ITA,Europe,Southern Europe,58946570,301336.0,Rome,Italian; Catalan,EUR: Euro (€),AUT; FRA; SMR; SVN; CHE; VAT,False,False
+Ivory Coast,CIV,Africa,Western Africa,33293101,322463.0,Yamoussoukro,French,XOF: West African CFA franc (Fr),BFA; GHA; GIN; LBR; MLI,False,False
+Jamaica,JAM,Americas,Caribbean,2774538,10991.0,Kingston,English; Jamaican Patois,JMD: Jamaican dollar ($),,False,False
+Japan,JPN,Asia,Eastern Asia,122430000,377930.0,Tokyo,Japanese,JPY: Japanese yen (¥),,False,False
+Jersey,JEY,Europe,Northern Europe,104540,116.0,Saint Helier,English; French; Norman,GBP: British pound (£); JEP: Jersey pound (£),,False,False
+Jordan,JOR,Asia,Western Asia,11937000,89342.0,Amman,Arabic,JOD: Jordanian dinar (د.ا),IRQ; ISR; PSE; SAU; SYR,False,False
+Kazakhstan,KAZ,Asia,Central Asia,20633529,2724900.0,Astana,Kazakh; Russian,KZT: Kazakhstani tenge (₸),CHN; KGZ; RUS; TKM; UZB,False,False
+Kenya,KEN,Africa,Eastern Africa,54227015,580367.0,Nairobi,English; Swahili,KES: Kenyan shilling (Sh),ETH; SOM; SSD; TZA; UGA,False,False
+Kiribati,KIR,Oceania,Micronesia,120740,811.0,South Tarawa,English; Gilbertese,AUD: Australian dollar ($); KID: Kiribati dollar ($),,False,False
+Kosovo,UNK,Europe,Southeast Europe,1582322,10908.0,Pristina,Albanian; Serbian,EUR: Euro (€),ALB; MKD; MNE; SRB,False,False
+Kuwait,KWT,Asia,Western Asia,4691416,17818.0,Kuwait City,Arabic,KWD: Kuwaiti dinar (د.ك),IRQ; SAU,False,False
+Kyrgyzstan,KGZ,Asia,Central Asia,7404300,199951.0,Bishkek,Kyrgyz; Russian,KGS: Kyrgyzstani som (с),CHN; KAZ; TJK; UZB,False,False
+Laos,LAO,Asia,South-Eastern Asia,7745000,236800.0,Vientiane,Lao,LAK: Lao kip (₭),MMR; KHM; CHN; THA; VNM,False,False
+Latvia,LVA,Europe,Northern Europe,1828600,64559.0,Riga,Latvian,EUR: Euro (€),BLR; EST; LTU; RUS,False,False
+Lebanon,LBN,Asia,Western Asia,5897467,10452.0,Beirut,Arabic; French,LBP: Lebanese pound (ل.ل),ISR; SYR,False,False
+Lesotho,LSO,Africa,Southern Africa,2116427,30355.0,Maseru,English; Sotho,LSL: Lesotho loti (L); ZAR: South African rand (R),ZAF,False,False
+Liberia,LBR,Africa,Western Africa,5248621,111369.0,Monrovia,English,LRD: Liberian dollar ($),GIN; CIV; SLE,False,False
+Libya,LBY,Africa,Northern Africa,7539852,1759540.0,Tripoli,Arabic,LYD: Libyan dinar (ل.د),DZA; TCD; EGY; NER; SDN; TUN,False,False
+Liechtenstein,LIE,Europe,Western Europe,41228,160.0,Vaduz,German,CHF: Swiss franc (Fr),AUT; CHE,False,False
+Lithuania,LTU,Europe,Northern Europe,2890874,65300.0,Vilnius,Lithuanian,EUR: Euro (€),BLR; LVA; POL; RUS,False,False
+Luxembourg,LUX,Europe,Western Europe,690959,2586.0,Luxembourg,German; French; Luxembourgish,EUR: Euro (€),BEL; FRA; DEU,False,False
+Macau,MAC,Asia,Eastern Asia,688000,30.0,,Portuguese; Chinese,MOP: Macanese pataca (P),CHN,False,False
+Madagascar,MDG,Africa,Eastern Africa,32658977,587041.0,Antananarivo,French; Malagasy,MGA: Malagasy ariary (Ar),,False,False
+Malawi,MWI,Africa,Eastern Africa,21201635,118484.0,Lilongwe,English; Chichewa,MWK: Malawian kwacha (MK),MOZ; TZA; ZMB,False,False
+Malaysia,MYS,Asia,South-Eastern Asia,34389400,330803.0,Kuala Lumpur,English; Malay,MYR: Malaysian ringgit (RM),BRN; IDN; THA,False,False
+Maldives,MDV,Asia,Southern Asia,515132,300.0,Malé,Divehi,MVR: Maldivian rufiyaa (.ރ),,False,False
+Mali,MLI,Africa,Western Africa,23929000,1240192.0,Bamako,French,XOF: West African CFA franc (Fr),DZA; BFA; GIN; CIV; MRT; NER; SEN,False,False
+Malta,MLT,Europe,Southern Europe,588254,316.0,Valletta,English; Maltese,EUR: Euro (€),,False,False
+Marshall Islands,MHL,Oceania,Micronesia,37548,181.0,Majuro,English; Marshallese,USD: United States dollar ($),,False,False
+Martinique,MTQ,Americas,Caribbean,378243,1128.0,Fort-de-France,French,EUR: Euro (€),,False,False
+Mauritania,MRT,Africa,Western Africa,4927532,1030700.0,Nouakchott,Arabic,MRU: Mauritanian ouguiya (UM),DZA; MLI; SEN; ESH,False,False
+Mauritius,MUS,Africa,Eastern Africa,1240316,2040.0,Port Louis,English; French; Mauritian Creole,MUR: Mauritian rupee (₨),,False,False
+Mayotte,MYT,Africa,Eastern Africa,226915,374.0,Mamoudzou,French,EUR: Euro (€),,False,False
+Mexico,MEX,Americas,North America,131231919,1964375.0,Mexico City,Spanish,MXN: Mexican peso ($),BLZ; GTM; USA,False,False
+Micronesia,FSM,Oceania,Micronesia,75817,702.0,Palikir,English,USD: United States dollar ($),,False,False
+Moldova,MDA,Europe,Eastern Europe,2365600,33846.0,Chișinău,Romanian,MDL: Moldovan leu (L),ROU; UKR,False,False
+Monaco,MCO,Europe,Western Europe,38857,2.02,Monaco,French,EUR: Euro (€),FRA,False,False
+Mongolia,MNG,Asia,Eastern Asia,3591120,1564110.0,Ulan Bator,Mongolian,MNT: Mongolian tögrög (₮),CHN; RUS,False,False
+Montenegro,MNE,Europe,Southeast Europe,622902,13812.0,Podgorica,Montenegrin,EUR: Euro (€),ALB; BIH; HRV; UNK; SRB,False,False
+Montserrat,MSR,Americas,Caribbean,4386,102.0,Plymouth,English,XCD: Eastern Caribbean dollar ($),,False,False
+Morocco,MAR,Africa,Northern Africa,37254695,446550.0,Rabat,Arabic; Standard Moroccan Tamazight,MAD: Moroccan dirham (د.م.),DZA; ESH; ESP,False,False
+Mozambique,MOZ,Africa,Eastern Africa,34958973,801590.0,Maputo,Portuguese,MZN: Mozambican metical (MT),MWI; ZAF; SWZ; TZA; ZMB; ZWE,False,False
+Myanmar,MMR,Asia,South-Eastern Asia,51375327,676578.0,Naypyidaw,Burmese,MMK: Burmese kyat (Ks),BGD; CHN; IND; LAO; THA,False,False
+Namibia,NAM,Africa,Southern Africa,3022401,825615.0,Windhoek,Afrikaans; German; English; Herero; Hai‖om; Kwangali; Lozi; Ndonga; Tswana,NAD: Namibian dollar ($); ZAR: South African rand (R),AGO; BWA; ZAF; ZMB,False,False
+Naoero,NRU,Oceania,Micronesia,11680,21.0,Yaren,English; Nauruan,AUD: Australian dollar ($),,False,False
+Nepal,NPL,Asia,Southern Asia,30034040,147181.0,Kathmandu,Nepali,NPR: Nepalese rupee (₨),CHN; IND,False,False
+Netherlands,NLD,Europe,Western Europe,18192693,41850.0,Amsterdam,Dutch,EUR: Euro (€),BEL; DEU,False,False
+New Caledonia,NCL,Oceania,Melanesia,264596,18575.0,Nouméa,French,XPF: CFP franc (₣),,False,False
+New Zealand,NZL,Oceania,Australia and New Zealand,4993923,270467.0,Wellington,English; Maori; New Zealand Sign Language,NZD: New Zealand dollar ($),,False,False
+Nicaragua,NIC,Americas,Central America,6874748,130373.0,Managua,Spanish,NIO: Nicaraguan córdoba (C$),CRI; HND,False,False
+Niger,NER,Africa,Western Africa,27522750,1267000.0,Niamey,French,XOF: West African CFA franc (Fr),DZA; BEN; BFA; TCD; LBY; MLI; NGA,False,False
+Nigeria,NGA,Africa,Western Africa,223800000,923768.0,Abuja,English,NGN: Nigerian naira (₦),BEN; CMR; TCD; NER,False,False
+Niue,NIU,Oceania,Polynesia,1681,260.0,Alofi,English; Niuean,NZD: New Zealand dollar ($),,False,False
+Norfolk Island,NFK,Oceania,Australia and New Zealand,2188,36.0,Kingston,English; Norfuk,AUD: Australian dollar ($),,False,False
+North Korea,PRK,Asia,Eastern Asia,25950000,120538.0,Pyongyang,Korean,KPW: North Korean won (₩),CHN; KOR; RUS,False,False
+North Macedonia,MKD,Europe,Southeast Europe,1836713,25713.0,Skopje,Macedonian,MKD: Macedonian denar (den),ALB; BGR; GRC; UNK; SRB,False,False
+Northern Cyprus,,Europe,Southern Europe,382836,3355.0,North Nicosia,Turkish,TRY: Turkish lira (₺),CYP,True,False
+Northern Mariana Islands,MNP,Oceania,Micronesia,46078,464.0,Saipan,Carolinian; Chamorro; English,USD: United States dollar ($),,False,False
+Norway,NOR,Europe,Northern Europe,5646598,323802.0,Oslo,Norwegian Nynorsk; Norwegian Bokmål; Northern Sami; Lule Sami; Southern Sami,NOK: Norwegian krone (kr),FIN; SWE; RUS,False,False
+Oman,OMN,Asia,Western Asia,5454352,309500.0,Muscat,Arabic,OMR: Omani rial (ر.ع.),SAU; ARE; YEM,False,False
+Pakistan,PAK,Asia,Southern Asia,241499431,881912.0,Islamabad,English; Urdu,PKR: Pakistani rupee (₨),AFG; CHN; IND; IRN,False,False
+Palau,PLW,Oceania,Micronesia,16733,459.0,Ngerulmud,English; Palauan,USD: United States dollar ($),,False,False
+Palestine,PSE,Asia,Western Asia,5557096,6220.0,Ramallah; Jerusalem,Arabic,EGP: Egyptian pound (ج.م); ILS: Israeli new shekel (₪); JOD: Jordanian dinar (د.ا),ISR; EGY; JOR,False,False
+Panama,PAN,Americas,Central America,4064780,75417.0,Panama City,Spanish,PAB: Panamanian balboa (B/.); USD: United States dollar ($),COL; CRI,False,False
+Papua New Guinea,PNG,Oceania,Melanesia,11781559,462840.0,Port Moresby,English; Hiri Motu; Tok Pisin,PGK: Papua New Guinean kina (K),IDN,False,False
+Paraguay,PRY,Americas,South America,6109644,406752.0,Asunción,Guarani; Spanish,PYG: Paraguayan guaraní (₲),ARG; BOL; BRA,False,False
+Peru,PER,Americas,South America,34157732,1285216.0,Lima,Aymara; Quechua; Spanish,PEN: Peruvian sol (S/),BOL; BRA; CHL; COL; ECU,False,False
+Philippines,PHL,Asia,South-Eastern Asia,114849400,342353.0,Manila,English; Filipino,PHP: Philippine peso (₱),,False,False
+Pitcairn Islands,PCN,Oceania,Polynesia,35,47.0,Adamstown,English,NZD: New Zealand dollar ($),,False,False
+Poland,POL,Europe,Central Europe,37212000,312679.0,Warsaw,Polish,PLN: Polish złoty (zł),BLR; CZE; DEU; LTU; RUS; SVK; UKR,False,False
+Portugal,PRT,Europe,Southern Europe,11424031,92090.0,Lisbon,Portuguese,EUR: Euro (€),ESP,False,False
+Puerto Rico,PRI,Americas,Caribbean,3184195,8870.0,San Juan,English; Spanish,USD: United States dollar ($),,False,False
+Qatar,QAT,Asia,Western Asia,3370611,11586.0,Doha,Arabic,QAR: Qatari riyal (ر.ق),SAU,False,False
+Romania,ROU,Europe,Southeast Europe,19041322,238391.0,Bucharest,Romanian,RON: Romanian leu (lei),BGR; HUN; MDA; SRB; UKR,False,False
+Russia,RUS,Europe,Eastern Europe,146028325,17098242.0,Moscow,Russian,RUB: Russian ruble (₽),AZE; BLR; CHN; EST; FIN; GEO; KAZ; PRK; LVA; LTU; MNG; NOR; POL; UKR,False,False
+Rwanda,RWA,Africa,Eastern Africa,14418145,26338.0,Kigali,English; French; Kinyarwanda,RWF: Rwandan franc (Fr),BDI; COD; TZA; UGA,False,False
+Réunion,REU,Africa,Eastern Africa,840974,2511.0,Saint-Denis,French,EUR: Euro (€),,False,False
+Saint Barthélemy,BLM,Americas,Caribbean,4255,21.0,Gustavia,French,EUR: Euro (€),,False,False
+"Saint Helena, Ascension and Tristan da Cunha",SHN,Africa,Western Africa,53192,394.0,Jamestown,English,GBP: British pound (£); SHP: Saint Helena pound (£),,False,False
+Saint Kitts and Nevis,KNA,Americas,Caribbean,54338,261.0,Basseterre,English,XCD: Eastern Caribbean dollar ($),,False,False
+Saint Lucia,LCA,Americas,Caribbean,184100,616.0,Castries,English,XCD: Eastern Caribbean dollar ($),,False,False
+Saint Martin,MAF,Americas,Caribbean,38659,53.0,Marigot,French,EUR: Euro (€),SXM,False,False
+Saint Pierre and Miquelon,SPM,Americas,North America,5790,242.0,Saint-Pierre,French,EUR: Euro (€),,False,False
+Saint Vincent and the Grenadines,VCT,Americas,Caribbean,109296,389.0,Kingstown,English,XCD: Eastern Caribbean dollar ($),,False,False
+Samoa,WSM,Oceania,Polynesia,205557,2842.0,Apia,English; Samoan,WST: Samoan tālā (T),,False,False
+San Marino,SMR,Europe,Southern Europe,33605,61.0,City of San Marino,Italian,EUR: Euro (€),ITA,False,False
+Saudi Arabia,SAU,Asia,Western Asia,35325004,2149690.0,Riyadh,Arabic,SAR: Saudi riyal (ر.س),IRQ; JOR; KWT; OMN; QAT; ARE; YEM,False,False
+Senegal,SEN,Africa,Western Africa,19575061,196722.0,Dakar,French,XOF: West African CFA franc (Fr),GMB; GIN; GNB; MLI; MRT,False,False
+Serbia,SRB,Europe,Southeast Europe,6532019,88361.0,Belgrade,Serbian,RSD: Serbian dinar (дин.),BIH; BGR; HRV; HUN; UNK; MKD; MNE; ROU,False,False
+Seychelles,SYC,Africa,Eastern Africa,123565,452.0,Victoria,Seychellois Creole; English; French,SCR: Seychellois rupee (₨),,False,False
+Sierra Leone,SLE,Africa,Western Africa,8460512,71740.0,Freetown,English,SLE: Sierra Leonean leone (Le),GIN; LBR,False,False
+Singapore,SGP,Asia,South-Eastern Asia,6208500,710.0,Singapore,English; Chinese; Malay; Tamil,SGD: Singapore dollar ($),,False,False
+Sint Maarten,SXM,Americas,Caribbean,58477,34.0,Philipsburg,English; French; Dutch,XCG: Caribbean guilder (Cg),MAF,False,False
+Slovakia,SVK,Europe,Central Europe,5403009,49037.0,Bratislava,Slovak,EUR: Euro (€),AUT; CZE; HUN; POL; UKR,False,False
+Slovenia,SVN,Europe,Central Europe,2138751,20273.0,Ljubljana,Slovenian,EUR: Euro (€),AUT; HRV; ITA; HUN,False,False
+Solomon Islands,SLB,Oceania,Melanesia,828857,28896.0,Honiara,English,SBD: Solomon Islands dollar ($),,False,False
+Somalia,SOM,Africa,Eastern Africa,20305907,637657.0,Mogadishu,Arabic; Somali,SOS: Somali shilling (Sh),DJI; ETH; KEN,False,False
+Somaliland,,Africa,Eastern Africa,4914100,137600.0,Hargeisa,Somali; Arabic; English,SLSH: Somaliland shilling (Sl.Sh),DJI; ETH; SOM,True,False
+South Africa,ZAF,Africa,Southern Africa,63015904,1221037.0,Pretoria; Cape Town; Bloemfontein,Afrikaans; English; Southern Ndebele; Northern Sotho; Sotho; Swazi; Tswana; Tsonga; Venda; Xhosa; Zulu,ZAR: South African rand (R),BWA; LSO; MOZ; NAM; SWZ; ZWE,False,False
+South Georgia,SGS,Antarctic,,30,3903.0,King Edward Point,English,GBP: British pound (£),,False,False
+South Korea,KOR,Asia,Eastern Asia,51106229,100210.0,Seoul,Korean,KRW: South Korean won (₩),PRK,False,False
+South Ossetia,,Asia,Western Asia,56520,3900.0,Tskhinvali,Ossetic; Russian,RUB: Russian ruble (₽),GEO; RUS,True,False
+South Sudan,SSD,Africa,Middle Africa,12703714,619745.0,Juba,English,SSP: South Sudanese pound (£),CAF; COD; ETH; KEN; SDN; UGA,False,False
+Spain,ESP,Europe,Southern Europe,49935642,505992.0,Madrid,Spanish; Catalan; Basque; Galician; Aranese,EUR: Euro (€),AND; FRA; GIB; PRT; MAR,False,False
+Sri Lanka,LKA,Asia,Southern Asia,21756000,65610.0,Sri Jayawardenepura Kotte,Sinhala; Tamil,LKR: Sri Lankan rupee (Rs),,False,False
+Sudan,SDN,Africa,Northern Africa,53282719,1886068.0,Khartoum,Arabic; English,SDG: Sudanese pound (ج.س),CAF; TCD; EGY; ERI; ETH; LBY; SSD,False,False
+Suriname,SUR,Americas,South America,616500,163820.0,Paramaribo,Dutch,SRD: Surinamese dollar ($),BRA; GUF; GUY,False,False
+Svalbard and Jan Mayen,SJM,Europe,Northern Europe,2562,61399.0,Longyearbyen,Norwegian,NOK: Norwegian krone (kr),,False,False
+Sweden,SWE,Europe,Northern Europe,10621725,450295.0,Stockholm,Swedish,SEK: Swedish krona (kr),FIN; NOR,False,False
+Switzerland,CHE,Europe,Western Europe,9154896,41284.0,Bern,French; Swiss German; Italian; Romansh,CHF: Swiss franc (Fr),AUT; FRA; ITA; LIE; DEU,False,False
+Syria,SYR,Asia,Western Asia,26472497,185180.0,Damascus,Arabic,SYP: Syrian pound (£),IRQ; ISR; JOR; LBN; TUR,False,False
+São Tomé and Príncipe,STP,Africa,Middle Africa,220372,964.0,São Tomé,Portuguese,STN: São Tomé and Príncipe dobra (Db),,False,False
+Taiwan,TWN,Asia,Eastern Asia,23204000,36193.0,Taipei,Chinese,TWD: New Taiwan dollar ($),,False,False
+Tajikistan,TJK,Asia,Central Asia,10721000,143100.0,Dushanbe,Russian; Tajik,TJS: Tajikistani somoni (ЅМ),AFG; CHN; KGZ; UZB,False,False
+Tanzania,TZA,Africa,Eastern Africa,70038850,945087.0,Dodoma,English; Swahili,TZS: Tanzanian shilling (Sh),BDI; COD; KEN; MWI; MOZ; RWA; UGA; ZMB,False,False
+Thailand,THA,Asia,South-Eastern Asia,70250751,513120.0,Bangkok,Thai,THB: Thai baht (฿),MMR; KHM; LAO; MYS,False,False
+Timor-Leste,TLS,Asia,South-Eastern Asia,1409452,14874.0,Dili,Portuguese; Tetum,USD: United States dollar ($),IDN,False,False
+Togo,TGO,Africa,Western Africa,8095498,56785.0,Lomé,French,XOF: West African CFA franc (Fr),BEN; BFA; GHA,False,False
+Tokelau,TKL,Oceania,Polynesia,1411,12.0,Fakaofo,English; Samoan; Tokelauan,NZD: New Zealand dollar ($),,False,False
+Tonga,TON,Oceania,Polynesia,100179,747.0,Nuku'alofa,English; Tongan,TOP: Tongan paʻanga (T$),,False,False
+Trinidad and Tobago,TTO,Americas,Caribbean,1512779,5130.0,Port of Spain,English,TTD: Trinidad and Tobago dollar ($),,False,False
+Tunisia,TUN,Africa,Northern Africa,11992843,163610.0,Tunis,Arabic,TND: Tunisian dinar (د.ت),DZA; LBY,False,False
+Turkey,TUR,Asia,Western Asia,86092168,783562.0,Ankara,Turkish,TRY: Turkish lira (₺),ARM; AZE; BGR; GEO; GRC; IRN; IRQ; SYR,False,False
+Turkmenistan,TKM,Asia,Central Asia,7057841,488100.0,Ashgabat,Russian; Turkmen,TMT: Turkmenistan manat (m),AFG; IRN; KAZ; UZB,False,False
+Turks and Caicos Islands,TCA,Americas,Caribbean,52299,948.0,Cockburn Town,English,USD: United States dollar ($),,False,False
+Tuvalu,TUV,Oceania,Polynesia,10643,26.0,Funafuti,English; Tuvaluan,AUD: Australian dollar ($); TVD: Tuvaluan dollar ($),,False,False
+Uganda,UGA,Africa,Eastern Africa,45905417,241550.0,Kampala,English; Swahili,UGX: Ugandan shilling (Sh),COD; KEN; RWA; SSD; TZA,False,False
+Ukraine,UKR,Europe,Eastern Europe,28500000,603500.0,Kyiv,Ukrainian,UAH: Ukrainian hryvnia (₴),BLR; HUN; MDA; POL; ROU; RUS; SVK,False,False
+United Arab Emirates,ARE,Asia,Western Asia,11027129,83600.0,Abu Dhabi,Arabic,AED: United Arab Emirates dirham (د.إ),OMN; SAU,False,False
+United Kingdom,GBR,Europe,Northern Europe,66912637,242900.0,London,English,GBP: British pound (£),IRL,False,False
+United States,USA,Americas,North America,341784857,9372610.0,"Washington, D.C.",English,USD: United States dollar ($),CAN; MEX,False,False
+United States Minor Outlying Islands,UMI,Americas,North America,300,34.2,,English,USD: United States dollar ($),,False,False
+United States Virgin Islands,VIR,Americas,Caribbean,87146,347.0,Charlotte Amalie,English,USD: United States dollar ($),,False,False
+Uruguay,URY,Americas,South America,3480601,181034.0,Montevideo,Spanish,UYU: Uruguayan peso ($),ARG; BRA,False,False
+Uzbekistan,UZB,Asia,Central Asia,39047321,447400.0,Tashkent,Russian; Uzbek,UZS: Uzbekistani soʻm (so'm),AFG; KAZ; KGZ; TJK; TKM,False,False
+Vanuatu,VUT,Oceania,Melanesia,343320,12189.0,Port Vila,Bislama; English; French,VUV: Vanuatu vatu (Vt),,False,False
+Vatican City,VAT,Europe,Southern Europe,882,0.44,Vatican City,Italian; Latin,EUR: Euro (€),ITA,False,False
+Venezuela,VEN,Americas,South America,28633711,916445.0,Caracas,Spanish,VES: Venezuelan bolívar soberano (Bs.S.),BRA; COL; GUY,False,False
+Vietnam,VNM,Asia,South-Eastern Asia,102300000,331212.0,Hanoi,Vietnamese,VND: Vietnamese đồng (₫),KHM; CHN; LAO,False,False
+Wallis and Futuna,WLF,Oceania,Polynesia,11151,142.0,Mata-Utu,French,XPF: CFP franc (₣),,False,False
+Western Sahara,ESH,Africa,Northern Africa,510713,266000.0,El Aaiún,Hassaniya Arabic; Spanish,DZD: Algerian dinar (د.ج); MAD: Moroccan dirham (د.م.); MRU: Mauritanian ouguiya (UM),DZA; MRT; MAR,False,False
+Yemen,YEM,Asia,Western Asia,32684503,527968.0,Sana'a,Arabic,YER: Yemeni rial (﷼),OMN; SAU,False,False
+Zambia,ZMB,Africa,Eastern Africa,23003214,752612.0,Lusaka,English,ZMW: Zambian kwacha (ZK),AGO; BWA; COD; MWI; MOZ; NAM; TZA; ZWE,False,False
+Zimbabwe,ZWE,Africa,Southern Africa,16175966,390757.0,Harare,Barwe; English; Kalanga; Khoisan languages; Ndau; Northern Ndebele; Chichewa; Shona; Sotho; Tonga (Zambia); Tswana; Tsonga; Venda; Xhosa; Zimbabwean Sign Language,USD: United States dollar ($); ZWG: Zimbabwe Gold (ZiG),BWA; MOZ; ZAF; ZMB,False,False
+Åland Islands,ALA,Europe,Northern Europe,30654,1580.0,Mariehamn,Swedish,EUR: Euro (€),,False,False
